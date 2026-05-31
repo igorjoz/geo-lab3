@@ -1,0 +1,13 @@
+wariant,klasa,czułość,precyzja,dokładność_całkowita
+Tylko kanał zielony,dęby,0.345656,0.540813,0.442861
+Tylko kanał zielony,sosna,0.447464,0.615618,0.442861
+Tylko kanał zielony,drogi,0.635691,0.086549,0.442861
+Tylko kanał zielony,woda,0.871427,0.362895,0.442861
+Tylko tekstury GLCM,dęby,0.628503,0.743753,0.729238
+Tylko tekstury GLCM,sosna,0.768411,0.822931,0.729238
+Tylko tekstury GLCM,drogi,0.786279,0.189500,0.729238
+Tylko tekstury GLCM,woda,0.996062,0.908647,0.729238
+Kanał zielony i tekstury GLCM,dęby,0.686190,0.774562,0.758794
+Kanał zielony i tekstury GLCM,sosna,0.780113,0.833994,0.758794
+Kanał zielony i tekstury GLCM,drogi,0.804824,0.225510,0.758794
+Kanał zielony i tekstury GLCM,woda,0.995811,0.920248,0.758794

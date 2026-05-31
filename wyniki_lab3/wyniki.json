@@ -1,0 +1,179 @@
+[
+  {
+    "key": "green",
+    "name": "Tylko kanał zielony",
+    "confusion_matrix": [
+      [
+        98196,
+        90298,
+        52185,
+        43407
+      ],
+      [
+        78387,
+        156127,
+        79287,
+        35114
+      ],
+      [
+        2363,
+        4089,
+        12546,
+        738
+      ],
+      [
+        2625,
+        3096,
+        940,
+        45146
+      ]
+    ],
+    "metrics": {
+      "overall_accuracy": 0.4428609142935005,
+      "classes": [
+        {
+          "class_id": 1,
+          "class_name": "dęby",
+          "recall": 0.3456558929338299,
+          "precision": 0.5408132355937898
+        },
+        {
+          "class_id": 2,
+          "class_name": "sosna",
+          "recall": 0.44746428213175127,
+          "precision": 0.6156184693032609
+        },
+        {
+          "class_id": 3,
+          "class_name": "drogi",
+          "recall": 0.6356911228212404,
+          "precision": 0.08654920735661364
+        },
+        {
+          "class_id": 4,
+          "class_name": "woda",
+          "recall": 0.8714266411874844,
+          "precision": 0.3628953820184076
+        }
+      ]
+    }
+  },
+  {
+    "key": "textures",
+    "name": "Tylko tekstury GLCM",
+    "confusion_matrix": [
+      [
+        178549,
+        56195,
+        46466,
+        2876
+      ],
+      [
+        59098,
+        268110,
+        19888,
+        1819
+      ],
+      [
+        2238,
+        1487,
+        15518,
+        493
+      ],
+      [
+        180,
+        7,
+        17,
+        51603
+      ]
+    ],
+    "metrics": {
+      "overall_accuracy": 0.7292376345551165,
+      "classes": [
+        {
+          "class_id": 1,
+          "class_name": "dęby",
+          "recall": 0.6285033405377245,
+          "precision": 0.7437527336346407
+        },
+        {
+          "class_id": 2,
+          "class_name": "sosna",
+          "recall": 0.7684106444262929,
+          "precision": 0.8229307026725067
+        },
+        {
+          "class_id": 3,
+          "class_name": "drogi",
+          "recall": 0.7862788812322659,
+          "precision": 0.18950042130200637
+        },
+        {
+          "class_id": 4,
+          "class_name": "woda",
+          "recall": 0.996062308182292,
+          "precision": 0.9086474969625469
+        }
+      ]
+    }
+  },
+  {
+    "key": "all",
+    "name": "Kanał zielony i tekstury GLCM",
+    "confusion_matrix": [
+      [
+        194937,
+        52640,
+        33924,
+        2585
+      ],
+      [
+        54618,
+        272193,
+        20614,
+        1490
+      ],
+      [
+        1916,
+        1540,
+        15884,
+        396
+      ],
+      [
+        203,
+        0,
+        14,
+        51590
+      ]
+    ],
+    "metrics": {
+      "overall_accuracy": 0.7587943407367035,
+      "classes": [
+        {
+          "class_id": 1,
+          "class_name": "dęby",
+          "recall": 0.6861900973648825,
+          "precision": 0.7745615359552437
+        },
+        {
+          "class_id": 2,
+          "class_name": "sosna",
+          "recall": 0.7801126348824212,
+          "precision": 0.8339936207958379
+        },
+        {
+          "class_id": 3,
+          "class_name": "drogi",
+          "recall": 0.8048236724766923,
+          "precision": 0.2255096825486967
+        },
+        {
+          "class_id": 4,
+          "class_name": "woda",
+          "recall": 0.9958113768409674,
+          "precision": 0.9202475874493855
+        }
+      ]
+    }
+  }
+]
